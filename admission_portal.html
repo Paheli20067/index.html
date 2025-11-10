@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Portal</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #f7f9fc;
+            font-size: Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        h1, h2{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        form{
+            border: 2px solid gray;
+            width: 400px;
+            background-color: white;
+            padding: 20px;
+            margin: 30px auto;
+            border-radius: 10px;
+        }
+        input[type="text"], input[type="email"], input[type="number"], textarea{
+            width: 100%;
+            height: 35px;
+            padding: 5px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        img{
+            display: block;
+            margin: 0 auto;
+            border-radius: 10px;
+        }
+        button{
+            background-color: #2B6CB0;
+            color: white;
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #1e4f8a;
+        }
+        footer{
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #666;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Newton College – Student Admission Portal</h1>
+    <h2 style="text-decoration: underline;">
+        Welcome to the Online Admission Form
+    </h2>
+    <img src="https://campusways.com/wp-content/uploads/2024/04/Svyasa-editeed-4.gif" alt="Newton College Logo" style="width:1400px;height:600px;">
+    <p>Please fill in your details accurately to apply for admission to your preferred course.</p>
+    <hr>
+    
+    <label for="fullName">Full Name:</label>
+    <input type="text" id="fullName" name="fullName" placeholder="Enter name"><br>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter email"><br>
+    
+    <label for="number">Contact Number:</label>
+    <input type="number" id="number" name="number" placeholder="Enter contact number"><br>
+    
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="Male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label>
+    <input type="radio" id="other" name="gender" value="Other">
+    <label for="other">Other</label><br>
+
+    <label for="course">Select Course:</label>
+    <select id="course" name="course">
+        <option value="computerScience">Computer Science</option>
+        <option value="businessAdministration">Business Administration</option>
+        <option valur="mbbs">MBBS</option>
+    </select><br>
+
+    <label for="address">Address:</label>
+    <textarea id="address" name="address" placeholder="Enter address"></textarea><br>
+
+    <label for="photo">Upload Photo:</label>
+    <input type="file" id="photo" name="photo" accept="image/*"><br>
+
+    <button type="submit">submit</button>
+
+    <footer>
+        © 2025 Newton College. All rights reserved.
+    </footer>
+
+
+
+
+
+
+</body>
+</html>
